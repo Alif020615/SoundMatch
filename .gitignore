@@ -1,0 +1,30 @@
+# Python virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local data, cache arrays, and plots
+# Users should run python run_pipeline.py to fetch and build these locally
+data/features_30_sec.csv
+data/processed_tracks.csv
+data/audio_features.npy
+data/metadata_embeddings.npy
+data/audio_scaler.pkl
+data/feature_cols.pkl
+data/audio_clusters.png
+data/metadata_clusters.png
+data/search_benchmark_results.csv
+data/evaluation_results.txt
+temp_uploaded_track.wav
+
+# Operating System files
+.DS_Store
+Thumbs.db
