@@ -28,3 +28,9 @@ temp_uploaded_track.wav
 # Operating System files
 .DS_Store
 Thumbs.db
+
+# PyInstaller build files
+build/
+dist/
+*.spec
+
